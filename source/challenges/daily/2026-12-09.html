@@ -1,0 +1,52 @@
+<c>
+  <r></r>
+  <y></y>
+  <r></r>
+  <z></z>
+  <x></x>
+  <z></z>
+  <r></r>
+  <y></y>
+  <r></r>
+</c>
+<style>
+  body {
+    display: grid;
+    background: #62306D;
+
+    c {
+      display: grid;
+      gap: 20px;
+      place-content: center;
+      grid-template-columns: auto auto auto;
+      place-self: center;
+      background: #E38F66;
+      border-radius: 50%;
+      width: 230px;
+      height: 230px;
+
+      * {
+        width: 30px;
+        height: 30px;
+        background: #AA445F;
+        border-radius: 0 0 100%;
+      }
+
+      y, z {
+        background: #F7EC7D;
+      }
+
+      y {
+        border-radius: 0 0 0 100%;
+      }
+
+      z {
+        border-radius: 0 100% 0 0;
+      }
+
+      x {
+        border-radius: 100% 0 0;
+      }
+    }
+  }
+</style>
