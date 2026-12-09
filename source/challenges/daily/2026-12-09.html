@@ -1,51 +1,47 @@
-<c>
-  <r></r>
-  <y></y>
-  <r></r>
-  <z></z>
-  <x></x>
-  <z></z>
-  <r></r>
-  <y></y>
-  <r></r>
-</c>
+<o>
+  <a></a>
+  <b></b>
+  <a></a>
+  <c></c>
+  <d></d>
+  <c></c>
+  <a></a>
+  <b></b>
+  <a></a>
+</o>
 <style>
   body {
     display: grid;
     background: #62306D;
 
-    c {
-      display: grid;
-      gap: 20px;
-      place-content: center;
-      grid-template-columns: auto auto auto;
+    o {
       place-self: center;
-      background: #E38F66;
+      display: grid;
+      grid: repeat(3, 30px) / repeat(3, 30px);
+      gap: 20px;
+      padding: 50px;
       border-radius: 50%;
-      width: 230px;
-      height: 230px;
+      background: #E38F66;
 
       * {
-        width: 30px;
-        height: 30px;
         background: #AA445F;
-        border-radius: 0 0 100%;
+        border-radius: 0 0 30px;
       }
 
-      y, z {
+      b, c {
         background: #F7EC7D;
       }
 
-      y {
-        border-radius: 0 0 0 100%;
+      b {
+        rotate: 90deg;
       }
 
-      z {
-        border-radius: 0 100% 0 0;
+      c {
+        rotate: -90deg;
       }
 
-      x {
-        border-radius: 100% 0 0;
+      d {
+        rotate: 180deg;
       }
     }
   }
