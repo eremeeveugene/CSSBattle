@@ -1,0 +1,48 @@
+<o>
+  <a></a>
+  <b></b>
+  <a></a>
+  <c></c>
+  <d></d>
+  <c></c>
+  <a></a>
+  <b></b>
+  <a></a>
+</o>
+<style>
+  body {
+    display: grid;
+    background: #62306D;
+
+    o {
+      place-self: center;
+      display: grid;
+      grid: repeat(3, 30px) / repeat(3, 30px);
+      gap: 20px;
+      padding: 50px;
+      border-radius: 50%;
+      background: #E38F66;
+
+      * {
+        background: #AA445F;
+        border-radius: 0 0 30px;
+      }
+
+      b, c {
+        background: #F7EC7D;
+      }
+
+      b {
+        rotate: 90deg;
+      }
+
+      c {
+        rotate: -90deg;
+      }
+
+      d {
+        rotate: 180deg;
+      }
+    }
+  }
+</style>
