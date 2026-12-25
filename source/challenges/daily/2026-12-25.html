@@ -1,0 +1,37 @@
+<a></a>
+<b></b>
+<c></c>
+<d></d>
+<i></i>
+<style>
+  body {
+    display: grid;
+    grid: auto / auto auto;
+    place-content: center;
+    background: #DCE8E4;
+
+    * {
+      border: 55px solid;
+      border-color: #2B3A67 #E94F37 #E94F37 #2B3A67;
+    }
+
+    a, c {
+      scale: -1;
+    }
+
+    a, d {
+      rotate: 90deg;
+    }
+
+    i {
+      position: absolute;
+      place-self: center;
+      padding: 20px;
+      border: 30px solid #DCE8E4;
+      border-radius: 50%;
+      background: #2B3A67 padding-box;
+      outline: 50px solid #DCE8E4;
+      outline-offset: 60px;
+    }
+  }
+</style>
